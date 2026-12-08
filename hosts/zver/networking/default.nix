@@ -2,6 +2,7 @@
 {
   imports = [
     ./docker
+    ./private-hosts.nix
   ];
   environment.systemPackages = with pkgs; [
     nftables
