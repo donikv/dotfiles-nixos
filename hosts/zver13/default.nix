@@ -26,12 +26,10 @@
     };
   };
  networking.nameservers = [ "8.8.8.8" "8.8.4.4" ];
- networking.hosts = {
-    "127.0.1.1" = ["zver13"];
-    "127.0.0.1" = ["localhost"];
- #   "192.0.2.1" = ["mail.example.com" "imap.example.com"];
- };
- #RTX 6000 PRO exclusive override
- hardware.nvidia.open = lib.mkForce true;
- hardware.nvidia-container-toolkit.enable = true;
+#  networking.hosts = {
+#     "127.0.1.1" = ["zver13"];
+#     "127.0.0.1" = ["localhost"];
+#  #   "192.0.2.1" = ["mail.example.com" "imap.example.com"];
+#  };
+
 }

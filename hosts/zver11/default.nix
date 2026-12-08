@@ -26,11 +26,11 @@
     };
   };
  networking.nameservers = [ "8.8.8.8" "8.8.4.4" ];
- networking.hosts = {
-    "127.0.1.1" = ["zver11"];
-    "127.0.0.1" = ["localhost"];
- #   "192.0.2.1" = ["mail.example.com" "imap.example.com"];
- };
+#  networking.hosts = {
+#     "127.0.1.1" = ["zver11"];
+#     "127.0.0.1" = ["localhost"];
+#  #   "192.0.2.1" = ["mail.example.com" "imap.example.com"];
+#  };
  # Aditional networking options
  # Host port open from anywhere (outside Docker)
  #networking.firewall.allowedTCPPorts = [ 5555 ];
